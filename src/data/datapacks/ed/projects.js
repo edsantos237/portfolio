@@ -24,7 +24,7 @@ export const projects = [
         tags: ["ccg", "claudecode", "frontend", "js", "nodejs"],
         dates: [{
             start: "2026-09",
-            end: null
+            end: "2026-12"
         }],
         summary: [
             "Web platform to create embroidery designs."
@@ -34,6 +34,11 @@ export const projects = [
             "## My contributions:",
             "* Web platform",
             "### **Partner**: [A Oficina](https://www.aoficina.pt/en/)",
+            {
+                type: "button",
+                label: "Website",
+                link: "https://linhadecodigo.aoficina.pt/"
+            },,
             {
                 type: "button",
                 label: "Project website",
@@ -48,7 +53,7 @@ export const projects = [
         tags: ["ccg", "csharp", "unity", "vr", "windows", "xr"],
         dates: [{
             start: "2026-08",
-            end: null
+            end: "2026-12"
         }],
         summary: [
             "UI assets for industrial machines monitoring and virtual simulation of their operations."
