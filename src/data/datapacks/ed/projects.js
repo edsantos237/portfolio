@@ -2,7 +2,50 @@ import { IoLogoGithub } from "react-icons/io5";
 import { FaFilePdf } from "react-icons/fa6";
 
 export const projects = [
-    
+    {
+        id: "eleosphere",
+        title: "Eleosphere",
+        tags: ["personal", "backend", "claudecode", "frontend", "fullstack", "js", "nextjs", "nodejs"],
+        dates: [{
+            start: "2026-11",
+            end: null
+        }],
+        summary: [
+            "Social network for social causes."
+        ],
+        description: [
+            "Eleosphere is a platform that answers \"what can I do near me?\" for social causes: charities, volunteering, animal shelters, food banks, goods banks, blood donation, environmental causes and more."
+        ]
+    },
+    {
+        id: "linha_de_codigo",
+        title: "Linha de Código",
+        label: "Linha de Código",
+        tags: ["ccg", "claudecode", "frontend", "js", "nodejs"],
+        dates: [{
+            start: "2026-09",
+            end: "2026-12"
+        }],
+        summary: [
+            "Web platform to create embroidery designs."
+        ],
+        description: [
+            "\"Linha de Código\" aims to create a web platform for creating Guimarães embroidery designs, built from a gallery of individual elements previously collected in \"*O traço e a linha*\" by Cecília Lages. In practical terms, the development of the web application will result from defining programming parameters that allow users to create an embroidery composition, which can then be printed and subsequently embroidered.",
+            "## My contributions:",
+            "* Web platform",
+            "### **Partner**: [A Oficina](https://www.aoficina.pt/en/)",
+            {
+                type: "button",
+                label: "Website",
+                link: "https://linhadecodigo.aoficina.pt/"
+            },,
+            {
+                type: "button",
+                label: "Project website",
+                link: "https://www.aoficina.pt/en/detail-eventos/20260501-linha-de-codigo/"
+            },
+        ]
+    },
     {
         id: "idex_machina",
         title: "IDEx MACHINA",
@@ -10,13 +53,13 @@ export const projects = [
         tags: ["ccg", "csharp", "unity", "vr", "windows", "xr"],
         dates: [{
             start: "2026-08",
-            end: null
+            end: "2026-12"
         }],
         summary: [
-            "UI assets for a industrial machines monitoring and virtual simulation of their operations."
+            "UI assets for industrial machines monitoring and virtual simulation of their operations."
         ],
         description: [
-            "The project aims to create an integrated digital platform for the complete development of industrial machines, from the mechanical design phase to the programming of automatons and virtual simulation of their operation.",
+            "IDEx MACHINA aims to create an integrated digital platform for the complete development of industrial machines, from the mechanical design phase to the programming of automatons and virtual simulation of their operation.",
             "This platform will feature advanced motion simulation, interoperable communication with robots from various brands, and integration of Extended Reality technology. By creating digital twins and an immersive interface, users will be able to validate projects more efficiently and with less risk. This holistic approach will reduce development time and costs, eliminating redundancies and promoting effective multidisciplinary collaboration.",
             "## My contributions:",
             "* UI assets, namely prefabs, scripts and scriptable objects.",
@@ -61,17 +104,28 @@ export const projects = [
             end: "2026-06"
         }],
         summary: [
-            "Gamified VR training course for robotics instruction and training."
+            {
+                type: "image",
+                path: "xrgrit.png"
+            }
         ],
         description: [
             {
                 type: "image",
-                path: "xrgrit.jpg"
+                path: "xrgrit.png"
             },
             "XR-GRIT is a Virtual Reality platform that redefines robotics training through immersive simulation and structured gamification.",
             "The system enables learners to perform realistic robotic operations such as pick-and-place, machine tending, and safety procedures, all within a fully virtual environment that replicates industrial conditions safely and accurately.",
             "At its core, XR-GRIT integrates narrative-driven missions, progress-tracking mechanics, and visual metaphors representing achievement and advancement.",
-            "Trainees are guided by an avatar facilitator, who introduces objectives, demonstrates procedures, and provides feedback throughout the modules, ensuring an intuitive, instructor-like learning flow.",
+            "Trainees are guided by an avatar facilitator, who introduces objectives, demonstrates procedures, and provides feedback throughout the modules, ensuring an intuitive, instructor-like learning flow.",            
+            {
+                type: "image",
+                path: "xrgrit2.png"
+            },
+            {
+                type: "image",
+                path: "xrgrit3.png"
+            },
             "## My contributions:",
             "* Integration into the VIROO platform.",
             "* Development of the environment, interactions, gamification mechanics and tutor timelines.",

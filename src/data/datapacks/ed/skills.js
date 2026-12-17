@@ -125,7 +125,13 @@ export const skills = [
         id: "claude",
         title: "Claude",
         icon: SiClaude,
-        tags: ["ai", "personal"]
+        tags: ["ai", "personal", "ccg"]
+    },
+    {
+        id: "claudecode",
+        title: "Claude Code",
+        icon: SiClaude,
+        tags: ["featured", "ai", "personal", "ccg"]
     },
     // {
     //     id: "clipchamp",
